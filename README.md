@@ -74,6 +74,10 @@ Also I have made and deployed the build to : https://vghosts.github.io/Unity-Slo
 
 ## Bonus
 I Guess a Complete Casino Environment where people are playing, attending to bar, or just resting on the couch sets up a nice world for the game to be set in, rather than just a screen with minigame, and ofcourse being able to walk around the place in 2D isometric is an added bonus.
+Ofcourse a Simple Opening Dialogue from the Casino Manager just helps set up the world.
+NPCs idling Brings single-frame sprites to life using a randomized breathing bob and turning.
+Roaming waiters Waits at the bar, picks a random non-repeating table or slot route via custom waypoints, pauses to serve, and walks back in reverse—with a subtle walk bob, directional sprite flip.
+Bar stools & lounge sofas are interactable so the player can hop onto non-gambling seats, and just sit and enjoy.
 
 
 ## Thought Process or Approach
